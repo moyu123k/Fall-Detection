@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Model files (large)
+*.h5
+*.pth
+*.pkl
+*.pt
+
+# Video files
+*.mp4
+*.avi
+*.mov
+
+# Images
+*.png
+*.jpg
+*.jpeg
+
+# Archives
+*.7z
+*.zip
+*.rar
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Output
+output/
+output_flexible/
+jieguo/
+frames/
+pose_detected_frames/
+predict/
+test_video/
+test_video.7z
+video_data_FULL/
+video_data_NOTFULL/
+nose_keypoints/
+under_keypoints/
+up_keypoints/
+
+# Sensitive
+*.avi
